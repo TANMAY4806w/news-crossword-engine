@@ -4,15 +4,20 @@ Self-improving two-agent news crossword engine (**Creator** + **Stateless 3-Pers
 
 ## Setup
 
+**Option A — Using `uv` (Recommended):**
 ```bash
 uv sync
 cp .env.example .env   # add GEMINI_API_KEY (or GROQ_API_KEY / OPENROUTER_API_KEY)
+uv run python run.py
 ```
 
-## Run Full Pipeline (5 Self-Improvement Rounds + 3 Final Unseen Days)
-
+**Option B — Standard `pip`:**
 ```bash
-uv run python run.py
+python -m venv .venv
+# Windows: .venv\Scripts\activate | macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env   # add GEMINI_API_KEY (or GROQ_API_KEY / OPENROUTER_API_KEY)
+python run.py
 ```
 
 This single command:
