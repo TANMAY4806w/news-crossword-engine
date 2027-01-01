@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#####TIME",
+    "####H###G",
+    "#GATORS#G",
+    "####K###E",
+    "###MILLER",
+    "##R#E###S",
+    "SCORSESE#",
+    "##M######",
+    "##AGENTS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "TIME",
+      "clue": "Publication grading its own technology predictions made back in January",
+      "topic": "current_affairs",
+      "source": {
+        "title": "We Made 5 Predictions About AI in 2026. Here's Our Report Card - Time Magazine",
+        "url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EGGERS",
+      "clue": "Director who chatted about his horror film Werwulf on NPR",
+      "topic": "entertainment",
+      "source": {
+        "title": "Filmmaker Robert Eggers talks about his new horror film, 'Werwulf' - NPR",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-5672620/filmmaker-robert-eggers-talks-about-his-new-horror-film-werwulf",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "HOKIES",
+      "clue": "Virginia Tech team that fell in the Military Bowl",
+      "topic": "sports",
+      "source": {
+        "title": "Hawkins Jr. Announces His Return to WVU - West Virginia University Athletics",
+        "url": "https://wvusports.com/news/2026/12/28/football-hawkins-jr-announces-his-return-to-wvu",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "GATORS",
+      "clue": "Jon Sumrall wrapped up his first year leading this Gainesville squad",
+      "topic": "sports",
+      "source": {
+        "title": "Florida Gators Football 2026-27 Transfer Portal Tracker - WRUF",
+        "url": "https://www.wruf.com/headlines/2026/12/29/2026-florida-gators-football-transfer-portal-tracker/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MILLER",
+      "clue": "Charlotte forward earning Eastern Conference honors for Week 10",
+      "topic": "sports",
+      "source": {
+        "title": "Cooper Flagg, Brandon Miller named NBA Players of the Week - NBA.com",
+        "url": "https://www.nba.com/news/nba-players-of-the-week-cooper-flagg-brandon-miller-week-10",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "ROMA",
+      "clue": "Acclaimed black-and-white masterpiece directed by Alfonso Cuarón for Netflix",
+      "topic": "entertainment",
+      "source": {
+        "title": "7 Netflix Original Movies That Are 10/10 Masterpieces, Ranked - ScreenRant",
+        "url": "https://screenrant.com/netflix-original-movies-masterpieces-ranked/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SCORSESE",
+      "clue": "Famed filmmaker who brought an expensive gangster epic to a streaming service",
+      "topic": "entertainment",
+      "source": {
+        "title": "7 Netflix Original Movies That Are 10/10 Masterpieces, Ranked - ScreenRant",
+        "url": "https://screenrant.com/netflix-original-movies-masterpieces-ranked/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "AGENTS",
+      "clue": "Autonomous digital helpers that got significantly better at executing tasks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In 2026, AI agents got better at doing tasks. What comes next? - Science News",
+        "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GATORS"
+        },
+        {
+          "word": "5A",
+          "guess": "MILLER"
+        },
+        {
+          "word": "3D",
+          "guess": "HOKIES"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "1A",
+          "guess": "TIME"
+        },
+        {
+          "word": "6D",
+          "guess": "ROMA"
+        },
+        {
+          "word": "7A",
+          "guess": "SCORSESE"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SCORSESE"
+        },
+        {
+          "word": "6D",
+          "guess": "ROMA"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENTS"
+        },
+        {
+          "word": "1A",
+          "guess": "TIME"
+        },
+        {
+          "word": "3D",
+          "guess": "TULANE"
+        },
+        {
+          "word": "4A",
+          "guess": "TULANE"
+        },
+        {
+          "word": "5A",
+          "guess": "MILLER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TIME"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "HOKIES"
+        },
+        {
+          "word": "4A",
+          "guess": "TULANE"
+        },
+        {
+          "word": "5A",
+          "guess": "MILLER"
+        },
+        {
+          "word": "6D",
+          "guess": "ROMA"
+        },
+        {
+          "word": "7A",
+          "guess": "SCORSESE"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

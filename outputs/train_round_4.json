@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "##BURROW#",
+    "#Z###O###",
+    "RECURSIVE",
+    "#N###E###",
+    "#D##T##P#",
+    "#A#HOLMES",
+    "#Y##W##A#",
+    "#AGENT#K#",
+    "####S####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BURROW",
+      "clue": "Cincinnati quarterback trying to avoid near misses in Week 16",
+      "topic": "sports",
+      "source": {
+        "title": "What happened to all the fantasy football points we needed in Week 16? - Yahoo Sports",
+        "url": "https://sports.yahoo.com/fantasy/article/what-happened-to-all-the-fantasy-football-points-we-needed-in-week-16-020602723.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "Leon who released a statement praising his star center's extension",
+      "topic": "sports",
+      "source": {
+        "title": "Knicks sign Karl-Anthony Towns to 4-year contract extension - NBA.com",
+        "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "ZENDAYA",
+      "clue": "Star of The Drama who appeared across multiple major films",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 Puts All of Hollywood’s Hottest New Stars in One Movie. One Towers Above the Rest. - Slate",
+        "url": "https://slate.com/culture/2026/12/dune-3-timothee-chalamet-zendaya-florence-pugh-robert-pattinson.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RECURSIVE",
+      "clue": "Type of self-improvement where AI designs better models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vals RSI Index Leaderboard and Methodology - Vals AI",
+        "url": "https://www.vals.ai/benchmarks/rsi_index",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "TOWNS",
+      "clue": "Karl-Anthony who signed a lucrative four-year extension with the Knicks",
+      "topic": "sports",
+      "source": {
+        "title": "Knicks sign Karl-Anthony Towns to 4-year contract extension - NBA.com",
+        "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "PEAK",
+      "clue": "Maximum point that automated systems might reach in three years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Claim: AI May Peak In The Next Three Years - Forbes",
+        "url": "https://www.forbes.com/sites/joemckendrick/2026/12/27/claim-ai-may-peak-in-the-next-three-years/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "HOLMES",
+      "clue": "Theranos founder Elizabeth featured in a buzzy documentary",
+      "topic": "entertainment",
+      "source": {
+        "title": "The joys of discovering a movie that's 'new' to you even if it came out years ago - NPR",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6062518/the-joys-of-discovering-a-movie-thats-new-to-you-even-if-it-came-out-years-ago",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "AGENT",
+      "clue": "Autonomous software entity promising major disruption ahead",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2027 in preview: AI agents promise more disruption - The Economist",
+        "url": "https://www.economist.com/the-world-in-brief/2026/12/28/5b68d828-6dcf-40a9-8e1a-5e6460bbb765",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "2D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "1A",
+          "guess": "BURROW"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "4A",
+          "guess": "RECURSION"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "PEAK"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "5D",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENT"
+        },
+        {
+          "word": "4A",
+          "guess": "RECURSION"
+        },
+        {
+          "word": "6D",
+          "guess": "PEAK"
+        },
+        {
+          "word": "1A",
+          "guess": "BURROW"
+        },
+        {
+          "word": "2D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "3D",
+          "guess": "ZENDAYA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "RECURSIVE"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENT"
+        },
+        {
+          "word": "5D",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "1A",
+          "guess": "BURROW"
+        },
+        {
+          "word": "2D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "3D",
+          "guess": "ZENDAYA"
+        },
+        {
+          "word": "6D",
+          "guess": "PEAK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

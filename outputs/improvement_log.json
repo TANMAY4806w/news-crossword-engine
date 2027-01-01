@@ -1,0 +1,97 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-24",
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": "0/3",
+    "avg_distance_from_5_6": 1.0,
+    "diagnosis": "All personas solved 7/8 words, which exceeds the target threshold of 5-6 solved words. The clues are slightly too direct, making it too easy for all personas to guess outside their primary domains.",
+    "change_summary": "Retained the balanced 3/3/2 topic mix but increased clue specificity and ambiguity slightly to reduce overall solve counts into the 5-6 range.",
+    "strategy_version": 2
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-25",
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 3
+    },
+    "personas_on_target": "2/3",
+    "avg_distance_from_5_6": 0.67,
+    "diagnosis": "Current_affairs_fan dropped to 3/8 while sports and entertainment are perfectly on target at 5/8. Clues for current affairs and non-domain crossovers became slightly too obscure for the current_affairs_fan.",
+    "change_summary": "Slightly ease the indirection on current affairs clues and intersection words to lift current_affairs_fan back into the 5-6 window, while keeping sports and entertainment strategies steady.",
+    "strategy_version": 3
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-26",
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "personas_on_target": "1/3",
+    "avg_distance_from_5_6": 0.67,
+    "diagnosis": "Sports fan is on target at 5/8, but entertainment and current affairs fans dipped to 4/8, falling just below the 5-6 target range.",
+    "change_summary": "Slightly ease the clue difficulty for entertainment and current affairs while keeping the successful 3/3/2 topic mix.",
+    "strategy_version": 4
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-27",
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "personas_on_target": "1/3",
+    "avg_distance_from_5_6": 1.0,
+    "diagnosis": "Entertainment fan and current affairs fan scored too high at 7/8 and 8/8 respectively, while sports fan was on target at 6/8. The topic mix drifted to 3 sports, 2 entertainment, and 3 current affairs which favoured the news readers. We need to tighten clue difficulty slightly for entertainment and current affairs, and return strictly to the 3 sports, 3 entertainment, and 2 current affairs topic balance.",
+    "change_summary": "Adjusted target topic mix back to 3 sports, 3 entertainment, and 2 current affairs. Increased clue difficulty slightly for current affairs and entertainment to lower their solve counts to the 5-6 range.",
+    "strategy_version": 5
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-28",
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": "1/3",
+    "avg_distance_from_5_6": 1.0,
+    "diagnosis": "Sports fan and current affairs fan scored above target (8/8 and 7/8 respectively), while entertainment fan is on target at 6/8. The sports fan over-solved by picking up multiple entertainment and current affairs clues due to insufficient indirection or easy crossings.",
+    "change_summary": "Slightly increase indirection for sports and current affairs clues to bring down the high scores for sports_fan and current_affairs_fan, while keeping entertainment balanced.",
+    "strategy_version": 6
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "version": 6,
+  "target_topic_mix": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2
+  },
+  "clue_difficulty_guidance": "Increase the subtlety and indirection for sports and current affairs clues to reduce over-solving, while maintaining a moderate difficulty balance across all domains.",
+  "word_selection_guidance": "Keep single-word answers (3 to 9 uppercase letters) with robust interlocking crossovers derived from news articles.",
+  "learned_lessons": [
+    "Sports fan over-solved by getting 8/8, indicating sports and crossing clues were too accessible.",
+    "Current affairs fan scored 7/8, requiring slightly more obscure phrasing for news-based words.",
+    "Maintaining the 3/3/2 topic mix is solid, but clue difficulty needs minor upward adjustments for sports and current affairs."
+  ]
+}

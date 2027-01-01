@@ -55,12 +55,10 @@ class CreatorStrategy(BaseModel):
     version: int = 1
     target_topic_mix: TopicMix = Field(default_factory=TopicMix)
     clue_difficulty_guidance: str = (
-        "Write clear, engaging clues grounded in each article's specific event. "
-        "Avoid quoting headline phrases verbatim; make solvers think slightly."
+        "Write straightforward clues directly describing the news event."
     )
     word_selection_guidance: str = (
-        "Pick well-known, 4-8 letter single words (common nouns, surnames, verbs, or places) "
-        "with vowel-rich letter patterns that intersect easily on a 9x9 grid."
+        "Pick single-word answers (3 to 9 uppercase letters) from the news articles."
     )
     learned_lessons: list[str] = Field(default_factory=list)
 
@@ -143,14 +141,16 @@ def create_puzzle(
 ) -> dict:
     """Generate a 9x9, 8-word connected puzzle using current CreatorStrategy."""
     system_prompt = (
-        "You are an expert New York Times-style mini-crossword Creator.\n"
-        "Generate 18 to 24 candidate words (6-8 per topic: sports, entertainment, current_affairs) "
+        "You are an expert New York Times Mini-crossword Creator.\n"
+        "Generate 20 to 26 candidate words (6-9 per topic: sports, entertainment, current_affairs) "
         "from today's news.\n"
         "Strict rules:\n"
         "- Each answer MUST be a single uppercase A-Z word, 3 to 9 letters (prefer 4 to 8).\n"
-        "- Each clue MUST come from the referenced article and MUST NOT contain the answer.\n"
+        "- Write crisp, fun, self-contained crossword clues (5 to 12 words) grounded in the news fact.\n"
+        "- NEVER reference 'article', 'article 1', 'story #', or meta-labels in any clue.\n"
+        "- Clues MUST NOT contain the answer.\n"
         "- Never invent URLs or dates; reference exact `topic` and `article_index`.\n"
-        f"- Target topic mix for 8-word puzzle: {strategy.target_topic_mix}\n"
+        f"- Target topic mix for 8-word puzzle: {strategy.target_topic_mix.model_dump()}\n"
         f"- Word selection rule: {strategy.word_selection_guidance}\n"
         f"- Clue difficulty rule: {strategy.clue_difficulty_guidance}\n"
         + (
@@ -165,8 +165,8 @@ def create_puzzle(
         "Return 18-24 high-quality candidate words with news-grounded clues."
     )
 
-    for attempt in range(2):
-        batch, _ = call_structured(system_prompt, user_prompt, CandidateBatch, temperature=0.4 + 0.2 * attempt)
+    for attempt in range(4):
+        batch, _ = call_structured(system_prompt, user_prompt, CandidateBatch, temperature=0.4 + 0.15 * attempt)
         enriched: list[dict] = []
         for c in batch.candidates:
             articles = digest.get(c.topic, [])
@@ -177,6 +177,8 @@ def create_puzzle(
             if not (3 <= len(ans) <= 9):
                 continue
             if ans.lower() in re.sub(r"[^a-z]", "", c.clue.lower()):
+                continue
+            if re.search(r"\barticle\s*#?\d*\b", c.clue, re.I):
                 continue
             enriched.append(
                 {
@@ -192,7 +194,7 @@ def create_puzzle(
             )
 
         ordered = _order_candidates_by_mix(enriched, strategy.target_topic_mix)
-        solved = solve_grid(ordered)
+        solved = solve_grid(ordered, topic_mix=strategy.target_topic_mix.model_dump())
         if solved is not None:
             grid_rows, numbered_words = solved
             return {
@@ -357,8 +359,9 @@ def reflect_and_update(
     system_prompt = (
         "You are the self-improvement optimizer for the Crossword Creator agent.\n"
         "Target: EVERY persona should solve 5 or 6 out of 8 words (<5 is too hard, >6 is too easy).\n"
-        "Analyze which topics/clues were too hard or too easy for each persona, and update the Creator's "
-        "word selection, topic mix, and clue difficulty rules for the next round."
+        "Make measured, incremental adjustments—avoid overcorrecting wildly between rounds.\n"
+        "Keep topic mix balanced (close to 3 sports, 3 entertainment, 2 current_affairs) so no persona "
+        "gets 0/8 or 8/8, and tune clue specificity so each persona solves its own domain + 2-3 headline/crossing clues."
     )
     user_prompt = (
         f"ROUND {round_num} TELEMETRY (news_date={puzzle['news_date']}):\n"
@@ -376,11 +379,15 @@ def reflect_and_update(
         word_selection_guidance=upd.word_selection_guidance,
         learned_lessons=upd.learned_lessons,
     )
+    on_target = sum(1 for v in scores.values() if 5 <= v <= 6)
+    avg_distance = round(sum(min(abs(v - 5), abs(v - 6)) for v in scores.values()) / 3.0, 2)
     log_entry = {
         "round": round_num,
         "news_date": puzzle["news_date"],
         "topic_mix": topic_counts,
         "scores": scores,
+        "personas_on_target": f"{on_target}/3",
+        "avg_distance_from_5_6": avg_distance,
         "diagnosis": upd.diagnosis,
         "change_summary": upd.change_summary,
         "strategy_version": new_strategy.version,

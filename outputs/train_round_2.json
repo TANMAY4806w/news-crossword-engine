@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#IOWA#M##",
+    "####N#A#C",
+    "#BRONNY#H",
+    "#U##A#O#A",
+    "#R##P###T",
+    "#R##O###B",
+    "#Y#ELBA#O",
+    "####I###T",
+    "##SISTERS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "IOWA",
+      "clue": "Hawkeyes team that pulled off a stunning 25-24 playoff upset over Tennessee",
+      "topic": "sports",
+      "source": {
+        "title": "Is there a College Football Playoff game today? Full schedule, times, TV channels to watch bowl games this weekend - Yahoo Sports",
+        "url": "https://sports.yahoo.com/college-football/articles/college-football-playoff-game-today-053001074.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANNAPOLIS",
+      "clue": "Historic Maryland home hosting the postseason clash for Virginia Tech",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hokie Tracks: 2026 Military Bowl Blog - Virginia Tech Athletics",
+        "url": "https://hokiesports.com/news/2026/12/26/hokie-tracks-2026-military-bowl-blog",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MAYO",
+      "clue": "Condiment bowl matchup featuring North Carolina against Illinois",
+      "topic": "sports",
+      "source": {
+        "title": "Football Set For Duke's Mayo Bowl Saturday Against Illinois - University of North Carolina Athletics",
+        "url": "https://goheels.com/news/2026/12/25/football-set-for-dukes-mayo-bowl-saturday-against-illinois",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CHATBOTS",
+      "clue": "Virtual assistants that reportedly abandon safe medical advice under pressure",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - Harvard Medical School",
+        "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BRONNY",
+      "clue": "James who bested his famous dad in a historic NBA family duel",
+      "topic": "sports",
+      "source": {
+        "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel - ESPN",
+        "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BURRY",
+      "clue": "Big Short investor warning Netflix against making a big dumb deal",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom - Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-071953599.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "ELBA",
+      "clue": "Actor meeting King Charles III in the emotional Netflix documentary The Trust",
+      "topic": "entertainment",
+      "source": {
+        "title": "From NFL Christmas Gameday to The Trust : What to Watch on Netflix - Netflix",
+        "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-25-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SISTERS",
+      "clue": "The Gay siblings from Chicago who helped shape gospel music history",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Gay Sisters, from Chicago's South Side, shaped gospel music alongside legends - CBS News",
+        "url": "https://www.cbsnews.com/chicago/news/the-gay-sisters-chicago-gospel-music-legends/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IOWA"
+        },
+        {
+          "word": "5A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "3D",
+          "guess": "DUKE"
+        },
+        {
+          "word": "5D",
+          "guess": "BURRY"
+        },
+        {
+          "word": "6A",
+          "guess": "ALEX"
+        },
+        {
+          "word": "7A",
+          "guess": "GAYSERS"
+        },
+        {
+          "word": "2D",
+          "guess": "ANNAPOLIS"
+        },
+        {
+          "word": "4D",
+          "guess": "CHATBOTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "6A",
+          "guess": "IDRI"
+        },
+        {
+          "word": "5D",
+          "guess": "BURRY"
+        },
+        {
+          "word": "7A",
+          "guess": "GAYSIST"
+        },
+        {
+          "word": "3D",
+          "guess": "DUKE"
+        },
+        {
+          "word": "1A",
+          "guess": "IOWA"
+        },
+        {
+          "word": "2D",
+          "guess": "ANNAPOLIS"
+        },
+        {
+          "word": "4D",
+          "guess": "CHATBOTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "5D",
+          "guess": "BURRY"
+        },
+        {
+          "word": "3D",
+          "guess": "DUKE"
+        },
+        {
+          "word": "4D",
+          "guess": "CHATBOTS"
+        },
+        {
+          "word": "7A",
+          "guess": "GAYSIST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

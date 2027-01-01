@@ -113,33 +113,15 @@ def _number_grid(
     return numbered
 
 
-def solve_grid(candidates: list[dict], time_limit_s: float = 4.0) -> tuple[list[str], list[dict]] | None:
-    """Place 8 connected words from `candidates` onto a 9x9 grid.
-
-    Returns `(grid_rows, numbered_words)` or `None` if no valid layout is found.
-    """
-    clean: list[dict] = []
-    seen_ans: set[str] = set()
-    for item in candidates:
-        ans = re.sub(r"[^A-Z]", "", str(item.get("answer", "")).upper())
-        if not (3 <= len(ans) <= SIZE) or ans in seen_ans:
-            continue
-        # Ensure answer does not appear in clue (check_puzzle.py rule)
-        clue = str(item.get("clue", "")).strip()
-        if ans.lower() in re.sub(r"[^a-z]", "", clue.lower()):
-            continue
-        seen_ans.add(ans)
-        clean.append({**item, "answer": ans, "clue": clue})
-
-    if len(clean) < TARGET_WORDS:
-        return None
-
-    # Sort by length descending (longest anchor first), keeping topic diversity earlier
-    clean.sort(key=lambda x: (-len(x["answer"]), x["answer"]))
-
+def _solve_once(
+    clean: list[dict],
+    time_limit_s: float,
+    topic_caps: dict[str, int] | None = None,
+) -> tuple[list[str], list[dict]] | None:
     grid = [["#"] * SIZE for _ in range(SIZE)]
     placed: list[tuple[str, int, int, dict]] = []
     used_indices: set[int] = set()
+    topic_counts: dict[str, int] = {}
     deadline = time.monotonic() + time_limit_s
 
     def backtrack() -> bool:
@@ -149,14 +131,15 @@ def solve_grid(candidates: list[dict], time_limit_s: float = 4.0) -> tuple[list[
             return False
 
         is_first = len(placed) == 0
-        # Build candidate placements ordered by intersection count + center proximity
         for idx, cand in enumerate(clean):
             if idx in used_indices:
+                continue
+            t = cand.get("topic", "other")
+            if topic_caps and topic_counts.get(t, 0) >= topic_caps.get(t, TARGET_WORDS):
                 continue
             word = cand["answer"]
             placements: list[tuple[int, int, int, str]] = []
             if is_first:
-                # Anchor near center
                 for d in ("across", "down"):
                     for r in (2, 3, 4, 1, 5, 0):
                         for c in (1, 2, 0, 3, 4):
@@ -172,12 +155,14 @@ def solve_grid(candidates: list[dict], time_limit_s: float = 4.0) -> tuple[list[
                                 placements.append((-hits, r, c, d))
                 placements.sort()
 
-            for _, r, c, d in placements[:12]:
+            for _, r, c, d in placements[:10]:
                 changes = _place(grid, word, r, c, d)
                 placed.append((d, r + 1, c + 1, cand))
                 used_indices.add(idx)
+                topic_counts[t] = topic_counts.get(t, 0) + 1
                 if backtrack():
                     return True
+                topic_counts[t] -= 1
                 used_indices.remove(idx)
                 placed.pop()
                 _unplace(grid, changes)
@@ -190,6 +175,51 @@ def solve_grid(candidates: list[dict], time_limit_s: float = 4.0) -> tuple[list[
     lookup = {(d, r, c, meta["answer"]): meta for d, r, c, meta in placed}
     numbered = _number_grid(grid_rows, lookup)
     return grid_rows, numbered
+
+
+def solve_grid(
+    candidates: list[dict],
+    time_limit_s: float = 8.0,
+    topic_mix: dict[str, int] | None = None,
+) -> tuple[list[str], list[dict]] | None:
+    """Place 8 connected words from `candidates` onto a 9x9 grid using multi-start backtracking."""
+    import random
+
+    clean: list[dict] = []
+    seen_ans: set[str] = set()
+    for item in candidates:
+        ans = re.sub(r"[^A-Z]", "", str(item.get("answer", "")).upper())
+        if not (3 <= len(ans) <= SIZE) or ans in seen_ans:
+            continue
+        clue = str(item.get("clue", "")).strip()
+        if ans.lower() in re.sub(r"[^a-z]", "", clue.lower()):
+            continue
+        seen_ans.add(ans)
+        clean.append({**item, "answer": ans, "clue": clue})
+
+    if len(clean) < TARGET_WORDS:
+        return None
+
+    rng = random.Random(42)
+    order1 = sorted(clean, key=lambda x: (abs(len(x["answer"]) - 6), -len(x["answer"])))
+    attempts = [order1]
+    for _ in range(3):
+        shuffled = list(clean)
+        rng.shuffle(shuffled)
+        attempts.append(shuffled)
+
+    cap_stages: list[dict[str, int] | None] = [None]
+    if topic_mix:
+        relaxed = {k: v + 1 for k, v in topic_mix.items()}
+        cap_stages = [topic_mix, relaxed, None]
+
+    per_try = max(0.35, time_limit_s / (len(attempts) * len(cap_stages)))
+    for caps in cap_stages:
+        for order in attempts:
+            res = _solve_once(order, per_try, topic_caps=caps)
+            if res is not None:
+                return res
+    return None
 
 
 if __name__ == "__main__":

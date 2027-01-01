@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##C#WAGON",
+    "##U#E####",
+    "#BRAD####",
+    "##R#D##L#",
+    "S#Y#I##E#",
+    "T###N##B#",
+    "R##EGGERS",
+    "I######O#",
+    "PENTAGON#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CURRY",
+      "clue": "Golden State star featured in the Christmas nighttime double-header",
+      "topic": "sports",
+      "source": {
+        "title": "10 numbers to know for NBA on Christmas Day 2026 - NBA.com",
+        "url": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "WAGON",
+      "clue": "Vehicle featured in an infamous shot that was quietly edited in Netflix streaming",
+      "topic": "entertainment",
+      "source": {
+        "title": "Netflix’s ‘Cliff Booth’ Quietly Changes the Infamous AI Backwards Wagon Shot - What's on Netflix",
+        "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "WEDDING",
+      "clue": "Ceremony planned by experimental AI agents in a strange experiment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents planned their 'wedding' — can we call them conscious? - NPR",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BRAD",
+      "clue": "Actor starring in the Netflix streaming movie about Cliff Booth",
+      "topic": "entertainment",
+      "source": {
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming - Netflix",
+        "url": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "LEBRON",
+      "clue": "Star player returning to Los Angeles in a holiday matchup",
+      "topic": "sports",
+      "source": {
+        "title": "10 numbers to know for NBA on Christmas Day 2026 - NBA.com",
+        "url": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "STRIP",
+      "clue": "Famous Las Vegas boulevard at the center of arena site debates",
+      "topic": "sports",
+      "source": {
+        "title": "Seven arena sites emerge as Las Vegas debates where the new NBA team will play - KSNV",
+        "url": "https://news3lv.com/news/local/seven-arena-sites-emerge-as-las-vegas-debates-where-the-new-nba-team-will-play",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "EGGERS",
+      "clue": "Filmmaker behind the dark horror movie Werwulf",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare - SlashFilm",
+        "url": "https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PENTAGON",
+      "clue": "Defense institution that unveiled a new cyber strategy highlighting AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop",
+        "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "3A",
+          "guess": "PITT"
+        },
+        {
+          "word": "2A",
+          "guess": "WAGON"
+        },
+        {
+          "word": "2D",
+          "guess": "WEDDING"
+        },
+        {
+          "word": "6A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "STRIP"
+        },
+        {
+          "word": "7A",
+          "guess": "PENTAGON"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PITT"
+        },
+        {
+          "word": "6A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "2A",
+          "guess": "WAGON"
+        },
+        {
+          "word": "1D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "7A",
+          "guess": "PENTAGON"
+        },
+        {
+          "word": "2D",
+          "guess": "WEDDING"
+        },
+        {
+          "word": "5D",
+          "guess": "STRIP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "WEDDING"
+        },
+        {
+          "word": "3A",
+          "guess": "BRAD"
+        },
+        {
+          "word": "1D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "2A",
+          "guess": "WAGON"
+        },
+        {
+          "word": "6A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "4D",
+          "guess": "DONCIC"
+        },
+        {
+          "word": "5D",
+          "guess": "STRIP"
+        },
+        {
+          "word": "7A",
+          "guess": "PENTAGON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

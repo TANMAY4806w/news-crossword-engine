@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "##W###G##",
+    "#PARKER##",
+    "##L###E#D",
+    "M#K##META",
+    "ALEX##N#V",
+    "R#R#####I",
+    "I###BEARS",
+    "O########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "WALKER",
+      "clue": "Iconic tobacco spokesman and Broadway actor passing away at ninety-nine",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99 - The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "GREEN",
+      "clue": "Longtime Golden State stalwart packaged in a major swap",
+      "topic": "sports",
+      "source": {
+        "title": "Reports: Wizards trade Anthony Davis to Warriors - NBA.com",
+        "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PARKER",
+      "clue": "Fiesta Bowl offensive MVP starring in the backfield",
+      "topic": "sports",
+      "source": {
+        "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals - NCAA.com",
+        "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DAVIS",
+      "clue": "Big trade target moving from Washington to Golden State",
+      "topic": "sports",
+      "source": {
+        "title": "Reports: Wizards trade Anthony Davis to Warriors - NBA.com",
+        "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "MARIO",
+      "clue": "Animated galactic hero featured in extensive concept artwork",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tons of The Super Mario Galaxy Movie concept art has surfaced - Nintendo Everything",
+        "url": "https://nintendoeverything.com/tons-of-the-super-mario-galaxy-movie-concept-art-has-surfaced/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "META",
+      "clue": "Tech giant whose private retreat hosted controversial remarks by its AI chief",
+      "topic": "current_affairs",
+      "source": {
+        "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ALEX",
+      "clue": "Hypothetical grape entrepreneur explaining tech economics",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI Economics for Dummies - McSweeney’s Internet Tendency",
+        "url": "https://www.mcsweeneys.net/articles/ai-economics-for-dummies",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "BEARS",
+      "clue": "Gridiron squad securing a tight Christmas Day victory on Netflix",
+      "topic": "entertainment",
+      "source": {
+        "title": "NFL Christmas Gameday Final Scores: Holiday Doubleheader Sleighs Live on Netflix - Netflix",
+        "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GREEN"
+        },
+        {
+          "word": "4D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "PARKER"
+        },
+        {
+          "word": "1D",
+          "guess": "PETERW"
+        },
+        {
+          "word": "6A",
+          "guess": "META"
+        },
+        {
+          "word": "8A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "7A",
+          "guess": "WINE"
+        },
+        {
+          "word": "5D",
+          "guess": "MARIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PETERWALKER"
+        },
+        {
+          "word": "8A",
+          "guess": "BEARS"
+        },
+        {
+          "word": "6A",
+          "guess": "META"
+        },
+        {
+          "word": "4D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "2D",
+          "guess": "CP"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WALKER"
+        },
+        {
+          "word": "6A",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "ALEX"
+        },
+        {
+          "word": "3A",
+          "guess": "SINGLE"
+        },
+        {
+          "word": "2D",
+          "guess": "FOOLE"
+        },
+        {
+          "word": "4D",
+          "guess": "POOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "8A",
+          "guess": "CHIEFS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

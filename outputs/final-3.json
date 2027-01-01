@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "###COHEN#",
+    "####L###M",
+    "#RAVENS#O",
+    "####M###N",
+    "#G##I###D",
+    "#R##STOVE",
+    "DAVIS###L",
+    "#P######L",
+    "NETFLIX#O"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "COHEN",
+      "clue": "Late-night host who had some harsh words for AI on CNN",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend” - Deadline",
+        "url": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "OLEMISS",
+      "clue": "Victorious football program in the Las Vegas Bowl",
+      "topic": "sports",
+      "source": {
+        "title": "No. 21 Football Claims Las Vegas Bowl Victory Over No. 12 USC, 35-24 - Ole Miss Athletics",
+        "url": "https://olemisssports.com/news/2026/12/31/no-21-football-claims-las-vegas-bowl-victory-over-no-12-usc-35-24",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MONDELLO",
+      "clue": "NPR film critic sharing his favorite cinematic flicks",
+      "topic": "entertainment",
+      "source": {
+        "title": "NPR's film critic Bob Mondello’s favorite movies of 2026 - NPR",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6030862/nprs-film-critic-bob-mondellos-favorite-movies-of-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "RAVENS",
+      "clue": "Baltimore side that suffered late heartbreak against Cincy",
+      "topic": "sports",
+      "source": {
+        "title": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win - NBC Sports",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "GRAPE",
+      "clue": "Pricey fruit used in a satirical economics breakdown for bots",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI Economics for Dummies - McSweeney’s Internet Tendency",
+        "url": "https://www.mcsweeneys.net/articles/ai-economics-for-dummies",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "STOVE",
+      "clue": "One of two upcoming spring album releases from Lana Del Rey",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lana Del Rey Announces Double Album Release in April - The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DAVIS",
+      "clue": "All-Star big man sent packing to the Bay Area",
+      "topic": "sports",
+      "source": {
+        "title": "Wizards deal All-Star big man Anthony Davis to Warriors - NBA.com",
+        "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NETFLIX",
+      "clue": "Streaming platform that sleighs with Christmas football doubleheaders",
+      "topic": "entertainment",
+      "source": {
+        "title": "NFL Christmas Gameday Final Scores: Holiday Doubleheader Sleighs Live on Netflix - Netflix",
+        "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "OLEMISS"
+        },
+        {
+          "word": "7A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "4A",
+          "guess": "RAVENS"
+        },
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "1A",
+          "guess": "MAHER"
+        },
+        {
+          "word": "6A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BOBMONDE"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COHEN"
+        },
+        {
+          "word": "2D",
+          "guess": "OLEMISS"
+        },
+        {
+          "word": "3D",
+          "guess": "MONDELLO"
+        },
+        {
+          "word": "4A",
+          "guess": "RAVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "TOAST"
+        },
+        {
+          "word": "6A",
+          "guess": "STOVE"
+        },
+        {
+          "word": "7A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIMEL"
+        },
+        {
+          "word": "2D",
+          "guess": "OLEMISS"
+        },
+        {
+          "word": "3D",
+          "guess": "BOBMONDELL"
+        },
+        {
+          "word": "4A",
+          "guess": "RAVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "GRAPE"
+        },
+        {
+          "word": "6A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

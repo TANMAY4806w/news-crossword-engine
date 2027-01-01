@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "DELREY##E",
+    "#L######I",
+    "#BAYLOR#S",
+    "#A####I#E",
+    "######E#N",
+    "###C##M#K",
+    "###M#MAYO",
+    "###A##N#T",
+    "###TOWNS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DELREY",
+      "clue": "Singer who pushed back her tenth album after initially calling it Lasso",
+      "topic": "entertainment",
+      "source": {
+        "title": "Everything We Know About Lana Del Rey’s Tenth Album - Rolling Stone",
+        "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ELBA",
+      "clue": "British actor who chatted with King Charles in a new Netflix documentary",
+      "topic": "entertainment",
+      "source": {
+        "title": "From NFL Christmas Gameday to The Trust : What to Watch on Netflix - Netflix",
+        "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-25-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EISENKOT",
+      "clue": "Israeli Prime Minister facing massive protests in Tel Aviv",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - NPR",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BAYLOR",
+      "clue": "Texas bowl participant facing off against Missouri",
+      "topic": "sports",
+      "source": {
+        "title": "2026-27 college football bowl game schedule, scores, TV channels, times - NCAA.com",
+        "url": "https://www.ncaa.com/news/football/article/2026-12-26/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "RIEMANN",
+      "clue": "Famous mathematical hypothesis reportedly tackled with the help of AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "CMAT",
+      "clue": "Irish country-pop artist behind the album 'Euro Country'",
+      "topic": "entertainment",
+      "source": {
+        "title": "How CMAT blends country, rock and traditional Irish music on 'Euro Country' - NPR",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-5753674-e1/how-cmat-blends-country-rock-and-traditional-irish-music-on-euro-country",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "MAYO",
+      "clue": "Condiment famously attached to the Charlotte bowl game won by Illinois",
+      "topic": "sports",
+      "source": {
+        "title": "Eisenmenger’s Dazzling Performance Leads Illinois to Duke’s Mayo Bowl Victory - University of Illinois Athletics - University of Illinois Athletics",
+        "url": "https://fightingillini.com/news/2026/12/26/football-eisenmengers-dazzling-performance-leads-illinois-to-dukes-mayo-bowl-victory",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "TOWNS",
+      "clue": "Star center who agreed to a huge extension with the Knicks",
+      "topic": "sports",
+      "source": {
+        "title": "Knicks sign Karl-Anthony Towns to 4-year contract extension - NBA.com",
+        "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "7A",
+          "guess": "MAYO"
+        },
+        {
+          "word": "6D",
+          "guess": "CMAT"
+        },
+        {
+          "word": "1A",
+          "guess": "LANADEL"
+        },
+        {
+          "word": "4A",
+          "guess": "BAYLOR"
+        },
+        {
+          "word": "2D",
+          "guess": "FIEN"
+        },
+        {
+          "word": "5D",
+          "guess": "RIEMANN"
+        },
+        {
+          "word": "3D",
+          "guess": "NETANYAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LANADEL"
+        },
+        {
+          "word": "2D",
+          "guess": "IDRI"
+        },
+        {
+          "word": "6D",
+          "guess": "CMAT"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "7A",
+          "guess": "MAYO"
+        },
+        {
+          "word": "4A",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "3D",
+          "guess": "NETANYAH"
+        },
+        {
+          "word": "5D",
+          "guess": "RIEMANN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LANADEL"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWNS"
+        },
+        {
+          "word": "6D",
+          "guess": "CMAT"
+        },
+        {
+          "word": "5D",
+          "guess": "RIEMANN"
+        },
+        {
+          "word": "7A",
+          "guess": "MAYO"
+        },
+        {
+          "word": "3D",
+          "guess": "NETANYAH"
+        },
+        {
+          "word": "2D",
+          "guess": "IDRIS"
+        },
+        {
+          "word": "4A",
+          "guess": "TEXAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

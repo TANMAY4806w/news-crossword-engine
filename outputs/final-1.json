@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###KIDMAN",
+    "##C####L#",
+    "#COSH##T#",
+    "G#R####M#",
+    "O#R####E#",
+    "L#I#CLINT",
+    "D#D##U###",
+    "E#O##K###",
+    "NARNIA###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "KIDMAN",
+      "clue": "Star of Rabbit Hole mentioned alongside Aaron Eckhart",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 25-Year-Old Azerbaijani Who’s Taking Hollywood by Storm - Slate",
+        "url": "https://slate.com/culture/2026/12/club-kid-the-debut-a24-movie-best-2026.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ALTMEN",
+      "clue": "OpenAI chief heading to Capitol Hill for a major industry grilling",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CORRIDOR",
+      "clue": "Geopolitical passage being reshaped by the worldwide technological race",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How the Global AI Race Is Reshaping the Middle Corridor - CSIS | Center for Strategic and International Studies",
+        "url": "https://www.csis.org/analysis/how-global-ai-race-reshaping-middle-corridor",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "COSH",
+      "clue": "Gridiron coach making headlines by stepping down and returning",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Cosh Steps Down as Stony Brook Football Head Coach - Stony Brook University Athletics",
+        "url": "https://stonybrookathletics.com/news/2026/12/29/billy-cosh-steps-down-as-football-head-coach",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "GOLDEN",
+      "clue": "First word in the geographic moniker of Stephen Curry's squad",
+      "topic": "sports",
+      "source": {
+        "title": "Victor Wembanyama, Giannis Antetokounmpo lead in first fan returns of NBA All-Star Voting 2027 - NBA.com",
+        "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "CLINT",
+      "clue": "Late legendary director who handled Juror Number Two",
+      "topic": "entertainment",
+      "source": {
+        "title": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands - The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "LUKA",
+      "clue": "Star guard trailing right behind the top vote-getter in the West",
+      "topic": "sports",
+      "source": {
+        "title": "Victor Wembanyama, Giannis Antetokounmpo lead in first fan returns of NBA All-Star Voting 2027 - NBA.com",
+        "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NARNIA",
+      "clue": "Magical realm revisited in an upcoming 2027 fantasy adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "Narnia: The Magician’s Nephew, Directed by Greta Gerwig, Roars to Life in 2027 - Netflix",
+        "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "COSH"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLDEN"
+        },
+        {
+          "word": "7D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "8A",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "6A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "1A",
+          "guess": "DANSTEVENS"
+        },
+        {
+          "word": "2D",
+          "guess": "SAMALTMAN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "6A",
+          "guess": "CLINT"
+        },
+        {
+          "word": "1A",
+          "guess": "KIDMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "CORRIDOR"
+        },
+        {
+          "word": "4A",
+          "guess": "COSH"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLDEN"
+        },
+        {
+          "word": "7D",
+          "guess": "SHAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "CORRIDOR"
+        },
+        {
+          "word": "4A",
+          "guess": "COSH"
+        },
+        {
+          "word": "6A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "8A",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLDEN"
+        },
+        {
+          "word": "7D",
+          "guess": "SGAI"
+        },
+        {
+          "word": "1A",
+          "guess": "SUTHERLAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
